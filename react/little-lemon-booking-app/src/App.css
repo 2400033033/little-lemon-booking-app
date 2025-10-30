@@ -1,0 +1,54 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fffbe6;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.header {
+  background-color: #f4d35e;
+  padding: 20px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.booking-form label {
+  font-weight: bold;
+}
+
+.booking-form input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+button {
+  background-color: #f4d35e;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #f6b93b;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}

@@ -1,0 +1,180 @@
+steps to create and run the project:
+
+new react project-> npm create vite@latest
+enter the project name
+slect the frame work
+slect the variant
+cd project name 
+npm install 
+npm run dev
+--------------------------------------------------------------------------------------------------
+what is the component in react 
+component is the builing blocks of the project 
+every project is having more than one component
+ex: loginpage, user, admin
+
+component code is mutable :
+
+right click on src folder , create a new folder 
+the name of the folder name is component
+right click on component folder create a new file 
+the name of the file is first.jsx
+
+components are two types :
+functional component
+class component
+
+=====================================================================================================
+
+what is React-HOOK:
+HOOkS are used to know the state and behaviour of the component:
+HOOKS are used t store the component
+EX:
+Usestate->store the data
+UseEffect->update the data 
+Usereference
+UseCallBack
+total(16 hooks in react)
+
+ex:
+import React, { useState,useEffect } from 'react'
+
+const Four = () => {
+    const[x,setX]=useState(100); 
+    useEffect(()=>{
+        setX(200);
+    })
+  return (
+    <div>
+      <p>{x}</p>
+    </div>
+  )
+}
+
+export default Four
+
+import React, { useState,useEffect } from 'react'
+
+const Four = () => {
+    const[x,setX]=useState(100); 
+    const[str,setStr]=useState("this is yasaswi");
+    const[bool,setBool]=useState(true);
+  return (
+    <div>
+      <p>{x}</p>
+      <p>{str}</p>
+      <p>{str.slice(0,9)}</p>
+      <p>{JSON.stringify(bool)}</p>
+    </div>
+  )
+}
+
+export default Four
+-----------------------------------------------
+Hooks with array 
+import React, { useState,useEffect } from 'react'
+
+const Arr = () => {
+    const[arr, setArr]=useState([10,20,30,40,50]);
+
+  return (
+    <div>
+      {
+        arr.map((element, index)=>{
+            return(<p>{element}</p>)
+        })
+      }
+    </div>
+  )
+}
+
+export default Arr
+
+----------------------------------------------------------------
+react hooks with an object:
+
+object is collection of key values pairs:
+keys are immutable and values are mutable 
+key must be initalised with one value 
+and values are printed with refference of keys
+ex:
+import React, { useState,useEffect } from 'react'
+
+const Arr = () => {
+   const[obj,setObj]=useState({"key1":"gopi","key2":"6620"})
+
+  return (
+    <div>
+      <p>{obj.key1}</p>
+      <p>{obj.key2}</p>
+    </div>
+  )
+}
+
+export default Arr
+----------------------------------------------
+array of objects:
+ex:
+const[emp,setEmp]=useState([{"empid":30255,"empname":"yasaswi","empsal":50000},
+    {"empid":30256,"empname":"sreeja","empsal":50001},
+    {"empid":30257,"empname":"vasavya","empsal":50002},
+    {"empid":30258,"empname":"sahithi","empsal":50003},
+    {"empid":30259,"empname":"tejaswi","empsal":50004}
+  ]);
+
+table properties in react:
+  thead-->>for heading
+  tbody-->>business logic
+  tfoot-->>footer of the table
+
+styles in css 
+import React from 'react'
+import "./External.css";
+const Internalcss = () => {
+  return (
+    <div>
+      <h1 style={{color:"blue",backgroundColor:"pink"}}>this is example for internal css</h1>
+      <h2>this is example for external css:</h2>
+    </div>
+  )
+}
+
+export default Internalcss
+===============================================================================================
+
+What is props in react ?
+props stands for property
+it is used the information between the components
+parent data is mutable
+child data is immutable
+
+what is props building?
+share the information between the child components
+
+
+
+
+parent to child - props
+child to child - props 
+<StrictMode>
+    <First />
+   <Four />
+   <Arr />
+   <Internalcss />
+  </StrictMode>,
+-------------------------------------------------------------------
+  import React from 'react'
+import Child2 from './Child2'
+
+const Child1 = (props) => {
+    
+  return (
+    <div>
+      <Child2 {...props} />
+    </div>
+  )
+}
+
+export default Child1
+
+import React from 'react'

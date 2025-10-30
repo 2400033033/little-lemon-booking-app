@@ -1,0 +1,14 @@
+/* === Global CSS Reset & Defaults === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #a8edea, #fed6e3);
+  color: #333;
+  overflow-y: auto;
+}
